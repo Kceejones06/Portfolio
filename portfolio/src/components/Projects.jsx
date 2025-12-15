@@ -29,7 +29,7 @@ const projects = [
    {
     title: "Onyema Audit",
     description:
-      "Onyema A is a passionate frontend developer focused on building clean, responsive, and user-friendly web experiences with modern technologies..",
+      "Onyema Audit is a professional audit and accounting firm dedicated to delivering accurate, transparent, and reliable financial services. The firm supports businesses with auditing, tax, and advisory solutions that promote compliance, growth, and long-term financial stability.",
     tags: ["React", "Node.js", "MongoDB","Tailwind CSS"],
     image: onyemaImg,
     github: "https://github.com/Kceejones06/onyema-audit",
